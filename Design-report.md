@@ -75,6 +75,6 @@ The class diagram below is the describes the latest version of the console versi
 
 This class diagram shows the current version of the web-ui implementation. It might not be obvious but the controller and repo classes are exactly the same. 
 
-##Code coverage##
+##Code coverage and code style##
 
-We are using the *Maven-checkstyle-plugin* to go over the code to check if it follows the *Sun coding conventions*.
+We are using the *Maven-checkstyle-plugin* to go over the code to check if it follows the *Sun coding conventions*. Jacoco is used for code coverage.
